@@ -15,7 +15,7 @@ Créditos:
 
 **Hiago / PortsDroid** — desenvolvedor também
 - GitHub: [@Portsgamedroid](https://github.com/Portsgamedroid)
-- Instagram: [Mobile Emulation](https://www.instagram.com/mobileemulation)
+- Instagram: [@yagoplaygames](https://www.instagram.com/yagoplaygames)
 - YouTube: [@mobileemulation](https://youtube.com/@mobileemulation)
 - Catálogo PORTS DROID: [Ports Droid](https://www.mediafire.com/file/lx8pgmoty5swaby/PORTS+DROID.apk/file)
 
@@ -36,6 +36,6 @@ Credits:
 
 **Hiago / PortsDroid** — developer too
 - GitHub: [@Portsgamedroid](https://github.com/Portsgamedroid)
-- Instagram: [Mobile Emulation](https://www.instagram.com/mobileemulation)
+- Instagram: [@yagoplaygames](https://www.instagram.com/yagoplaygames)
 - YouTube: [@mobileemulation](https://youtube.com/@mobileemulation)
 - PORTS DROID catalog: [Ports Droid](https://www.mediafire.com/file/lx8pgmoty5swaby/PORTS+DROID.apk/file)
