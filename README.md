@@ -13,7 +13,7 @@ Créditos:
 - Instagram: [@73suave_](https://www.instagram.com/73suave_)
 - YouTube: [@73suave](https://youtube.com/@73suave)
 
-**Hiago / PortsDroid** — desenvolvedor também
+**Hiago / PortsDroid** — desenvolvedor
 - GitHub: [@Portsgamedroid](https://github.com/Portsgamedroid)
 - Instagram: [@yagoplaygames](https://www.instagram.com/yagoplaygames)
 - YouTube: [@mobileemulation](https://youtube.com/@mobileemulation)
@@ -34,7 +34,7 @@ Credits:
 - Instagram: [@73suave_](https://www.instagram.com/73suave_)
 - YouTube: [@73suave](https://youtube.com/@73suave)
 
-**Hiago / PortsDroid** — developer too
+**Hiago / PortsDroid** — developer
 - GitHub: [@Portsgamedroid](https://github.com/Portsgamedroid)
 - Instagram: [@yagoplaygames](https://www.instagram.com/yagoplaygames)
 - YouTube: [@mobileemulation](https://youtube.com/@mobileemulation)
