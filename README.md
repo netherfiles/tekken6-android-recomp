@@ -11,7 +11,7 @@ Na primeira abertura, **todos os shaders e pipelines são pré-compilados uma ú
 ## Desempenho, resolução e compatibilidade
 
 - **60 FPS reais**, sem frame generation: menu a 60 FPS e luta a 60 na maior parte do tempo no Galaxy S24 FE (Exynos 2400e, Xclipse 940). Tela de **120 Hz** aproveitada na apresentação.
-- **Resolução interna** 1024×576 (original), 768×432 (leve) ou 640×360 (mais leve) — aqui dá pra diminuir pra ganhar folga. Offscreen 1024×1024 ou 512×512, escala de desenho 1×/2×/3×, limite de FPS 60/30/sem limite.
+- **Resolução ajustável pra menor e pra maior:** o jogo altera a resolução tanto pra menor quanto pra maior, pra priorizar **desempenho ou qualidade**. **Resolução interna** 1024×576 (original), 768×432 (leve) ou 640×360 (mais leve) pra desempenho; pra qualidade, resolução interna menor + **escala de desenho até 3×**. Offscreen 1024×1024 ou 512×512, escala de desenho 1×/2×/3×, limite de FPS 60/30/sem limite.
 - **Aba Desempenho completa:** driver Vulkan, afinidade de núcleos Exynos, present FIFO/Mailbox, submit Vulkan, qualidade de textura, threads de pipeline, MSAA 2×, anisotrópico 8× e modo eco.
 - **Compatibilidade:** Android 10 ou superior, arm64 (64 bits), GPU com Vulkan.
 
@@ -55,7 +55,7 @@ On first launch, **all shaders and pipelines are pre-compiled once and saved to 
 ## Performance, resolution and compatibility
 
 - **Real 60 FPS**, no frame generation: 60 FPS in menus and 60 FPS in fights most of the time on the Galaxy S24 FE (Exynos 2400e, Xclipse 940). **120 Hz** displays are used for frame presentation.
-- **Internal resolution** 1024×576 (original), 768×432 (light) or 640×360 (lighter) — lower it to gain headroom. Offscreen 1024×1024 or 512×512, draw scale 1×/2×/3×, FPS limit 60/30/unlimited.
+- **Resolution adjustable both lower and higher:** the game changes resolution both lower and higher, to prioritize **performance or quality**. **Internal resolution** 1024×576 (original), 768×432 (light) or 640×360 (lighter) for performance; for quality, lower internal resolution + **draw scale up to 3×**. Offscreen 1024×1024 or 512×512, draw scale 1×/2×/3×, FPS limit 60/30/unlimited.
 - **Full Performance tab:** Vulkan driver, Exynos core affinity, FIFO/Mailbox present, Vulkan submit, texture quality, pipeline threads, MSAA 2×, anisotropic 8× and eco mode.
 - **Compatibility:** Android 10 or newer, arm64 (64-bit), Vulkan-capable GPU.
 
